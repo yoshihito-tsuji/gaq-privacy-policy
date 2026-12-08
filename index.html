@@ -43,8 +43,10 @@
 
 <h3>外部通信について</h3>
 <ul>
-  <li><strong>AIモデルの初回ダウンロード時のみ</strong>、外部サーバー（Hugging Face）と通信します</li>
-  <li>モデルダウンロード完了後は、<strong>完全にオフラインで動作</strong>します</li>
+  <li><strong>AIモデルのダウンロード時</strong>（初回の標準モデルと、設定から追加するモデル）に、外部サーバー（Hugging Face）と通信します</li>
+  <li>「使い方」の「このアプリについて」で<strong>［更新を確かめる］を押したときだけ</strong>、最新のバージョンの番号を GitHub Pages（yoshihito-tsuji.github.io）から読みます。こちらから送るものはありません。起動時や定期的な自動の確認はしません。新しいバージョンがあるときは Microsoft Store の GaQ のページを開くだけで、アプリが自分で更新をダウンロードすることはありません</li>
+  <li>GitHub Pages への接続では、一般的なウェブの通信と同じく、利用者の IP アドレスなどが GitHub 側に届きます（GitHub のプライバシーポリシーに従います）</li>
+  <li>この2つのほかは通信せず、文字起こしは<strong>オフラインで動作</strong>します</li>
   <li>音声データ、文字起こし結果、設定情報は<strong>一切外部に送信されません</strong></li>
 </ul>
 
@@ -62,7 +64,7 @@
   <li>テレメトリ（利用統計）の収集なし</li>
   <li>エラーレポートの自動送信なし</li>
   <li>外部CDN/ライブラリの使用なし（全てローカル埋め込み）</li>
-  <li>サーバー通信は <code>127.0.0.1</code>（ローカル）のみ</li>
+  <li>画面とアプリ本体のあいだの通信は <code>127.0.0.1</code>（ローカル）のみ（外部との通信は「外部通信について」の2つだけ）</li>
 </ul>
 
 <div class="note">
@@ -83,8 +85,10 @@
 
 <h3>External Communication</h3>
 <ul>
-  <li>The app communicates with an external server (Hugging Face) <strong>only during the initial AI model download</strong></li>
-  <li>After the model download is complete, the app <strong>operates completely offline</strong></li>
+  <li>The app communicates with an external server (Hugging Face) <strong>when downloading AI models</strong> (the standard model on first launch, and any model you add in Settings)</li>
+  <li><strong>Only when you press "Check for updates"</strong> (Help &gt; About this app), the app reads the latest version number from GitHub Pages (yoshihito-tsuji.github.io). Nothing is sent from the app. There is no automatic or periodic check. If a newer version exists, the app only opens the GaQ page in the Microsoft Store; it never downloads updates by itself</li>
+  <li>As with any web request, connecting to GitHub Pages lets GitHub receive information such as your IP address (subject to GitHub's privacy policy)</li>
+  <li>Apart from these two, the app does not communicate externally, and transcription <strong>runs offline</strong></li>
   <li>Audio data, transcription results, and settings are <strong>never sent externally</strong></li>
 </ul>
 
@@ -102,7 +106,7 @@
   <li>No telemetry or usage statistics collection</li>
   <li>No automatic error reporting</li>
   <li>No external CDN or library usage (all embedded locally)</li>
-  <li>Server communication limited to <code>127.0.0.1</code> (localhost) only</li>
+  <li>Communication between the interface and the app itself is limited to <code>127.0.0.1</code> (localhost) only (external communication is limited to the two cases under "External Communication")</li>
 </ul>
 
 <div class="note">
@@ -125,7 +129,7 @@
 </section>
 
 <hr>
-<p class="meta">Last updated: 2026-09-03</p>
+<p class="meta">Last updated: 2026-12-08</p>
 
 <!-- アクセス数の計測（GoatCounter）。Cookie不使用・個人を識別する情報は取得しない -->
 <script data-goatcounter="https://yoshihito-tsuji.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
